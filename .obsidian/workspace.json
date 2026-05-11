@@ -1,0 +1,312 @@
+{
+  "main": {
+    "id": "bc5864fc5211afcc",
+    "type": "split",
+    "children": [
+      {
+        "id": "956443465a33d5a7",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "a1753b5ace5227e5",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Welcome.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Welcome"
+            }
+          },
+          {
+            "id": "ca5d6ea413717d03",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "กฎหมายระหว่างประเทศ.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "กฎหมายระหว่างประเทศ"
+            }
+          },
+          {
+            "id": "05ec431c92b94b90",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "กฎหมายระหว่างประเทศ.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "กฎหมายระหว่างประเทศ"
+            }
+          },
+          {
+            "id": "a6115d00f54617ff",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "กฎหมายระหว่างประเทศ.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "กฎหมายระหว่างประเทศ"
+            }
+          },
+          {
+            "id": "b9e7a6533b8972ae",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "กฎหมายระหว่างประเทศ.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "กฎหมายระหว่างประเทศ"
+            }
+          },
+          {
+            "id": "3e4f3283f6aa0de4",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "กฎหมายระหว่างประเทศ.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "กฎหมายระหว่างประเทศ"
+            }
+          },
+          {
+            "id": "e1129a7362ec92a0",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "1. ความหมายและลักษณะของกฎหมายระหว่างประเทศ.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "1. ความหมายและลักษณะของกฎหมายระหว่างประเทศ"
+            }
+          }
+        ],
+        "currentTab": 6
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "990dc194ef2c904a",
+    "type": "split",
+    "children": [
+      {
+        "id": "6f638ea3570a7d81",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "95644e38c5613751",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "8072a5444d07e802",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "da0ca8c1d30082de",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      },
+      {
+        "id": "01bf80702a4ccfa0",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "4f7116e2de9a3305",
+            "type": "leaf",
+            "state": {
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Graph view"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "39b167a8bcd682ef",
+    "type": "split",
+    "children": [
+      {
+        "id": "d60045bde8e7cb61",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "8d07462c3e1b82dd",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "968172770781f380",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "f0ef18512ea63615",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "11a92c718fb35005",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "2db97d34f562d729",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false,
+      "obsidian-git:Open Git source control": false,
+      "obsidian-textgenerator-plugin:Generate Text!": false,
+      "obsidian-textgenerator-plugin:Text Generator: Templates Packages Manager": false
+    }
+  },
+  "active": "4f7116e2de9a3305",
+  "lastOpenFiles": [
+    "1. ความหมายและลักษณะของกฎหมายระหว่างประเทศ.md",
+    "กฎหมายระหว่างประเทศ.md",
+    "4. บุคคลในกฎหมายระหว่างประเทศ.md",
+    "3. แหล่งที่มาของกฎหมายระหว่างประเทศ.md",
+    "2. ประวัติและวิวัฒนาการของกฎหมายระหว่างประเทศ.md",
+    "Welcome.md",
+    "index.md",
+    "textgenerator/templates/default/summarize.md",
+    "textgenerator/templates/default/rewrite.md",
+    "textgenerator/templates/default/getEmailPos.md",
+    "textgenerator/templates/default/simplify.md",
+    "textgenerator/templates/default/getTags.md",
+    "textgenerator/templates/default/getTitles.md",
+    "textgenerator/templates/default/getIdeas.md",
+    "textgenerator/templates/default/getParagraph.md",
+    "textgenerator/templates/default/summarizeLarge.md",
+    "textgenerator/templates/default/getEmailNeg.md",
+    "textgenerator/templates/default/getOutline.md",
+    "textgenerator/templates/default",
+    "textgenerator/templates",
+    "textgenerator",
+    "first"
+  ]
+}
